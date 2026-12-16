@@ -4,19 +4,18 @@
     "url": "https://spire.embl.de",
     "icon": "https://icons.duckduckgo.com/ip3/spire.embl.de.ico",
     "slug": "spire",
-    "status": "down",
-    "uptime": "98.52%",
-    "uptimeDay": "73.02%",
-    "uptimeWeek": "96.15%",
-    "uptimeMonth": "93.93%",
-    "uptimeYear": "95.74%",
-    "time": 1664,
-    "timeDay": 2425,
-    "timeWeek": 1918,
-    "timeMonth": 3203,
-    "timeYear": 1599,
+    "status": "up",
+    "uptime": "98.50%",
+    "uptimeDay": "41.65%",
+    "uptimeWeek": "91.66%",
+    "uptimeMonth": "92.90%",
+    "uptimeYear": "95.68%",
+    "time": 1666,
+    "timeDay": 2427,
+    "timeWeek": 1967,
+    "timeMonth": 3174,
+    "timeYear": 1600,
     "dailyMinutesDown": {
-      "2026-05-12": 120,
       "2026-05-16": 227,
       "2026-05-17": 116,
       "2026-05-18": 447,
@@ -85,7 +84,7 @@
       "2026-11-17": 345,
       "2026-12-05": 1171,
       "2026-12-04": 752,
-      "2026-12-16": 389
+      "2026-12-16": 841
     }
   }
 ]
