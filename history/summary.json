@@ -4,7 +4,7 @@
     "url": "https://spire.embl.de",
     "icon": "https://icons.duckduckgo.com/ip3/spire.embl.de.ico",
     "slug": "spire",
-    "status": "up",
+    "status": "down",
     "uptime": "98.46%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "88.76%",
@@ -13,7 +13,7 @@
     "time": 1673,
     "timeDay": 830,
     "timeWeek": 1262,
-    "timeMonth": 1535,
+    "timeMonth": 1512,
     "timeYear": 1612,
     "dailyMinutesDown": {
       "2026-06-05": 591,
